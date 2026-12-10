@@ -18,3 +18,5 @@ if __name__ == "__main__":
     print("Subtraction: 5 - 3 =", subtract_numbers(5, 3))
 
     print("Application Completed")
+
+    print("Automatic CI webhook test")
